@@ -1,0 +1,6 @@
+{
+  "name": "DockStack ITAM",
+  "description": "Blank starter project for DockStack ITAM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
